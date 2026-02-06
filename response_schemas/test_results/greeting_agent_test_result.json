@@ -1,0 +1,22 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "6985e914dea12af725a893dd",
+  "test_message": "My name is Taylor, I achieved something great",
+  "expected_purpose": "Generates warm, personalized greetings based on occasion",
+  "timestamp": "2026-02-06T13:15:14.529126",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Congratulations, Taylor! Your achievement is truly inspiring and you should be so proud of yourself. Well done!",
+      "occasion": "Congratulations",
+      "personalized_for": "Taylor"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-14T12:32:45Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"greeting\": \"Congratulations, Taylor! Your achievement is truly inspiring and you should be so proud of yourself. Well done!\",\n    \"occasion\": \"Congratulations\",\n    \"personalized_for\": \"Taylor\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Greeting Agent\",\n    \"timestamp\": \"2024-06-14T12:32:45Z\"\n  }\n}"
+}

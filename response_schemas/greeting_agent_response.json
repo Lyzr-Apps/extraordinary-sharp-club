@@ -1,0 +1,46 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "6985e914dea12af725a893dd",
+  "agent_purpose": "greeting_generation",
+  "description": "Generates personalized greetings based on user name, time of day, and occasion type (General, Morning, Birthday, Congratulations)",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "greeting": "string",
+      "occasion": "string",
+      "personalized_for": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Congratulations, Taylor! Your achievement is truly inspiring and you should be so proud of yourself. Well done!",
+      "occasion": "Congratulations",
+      "personalized_for": "Taylor"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-14T12:32:45Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T13:15:14.530100",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Congratulations, Taylor! Your achievement is truly inspiring and you should be so proud of yourself. Well done!",
+      "occasion": "Congratulations",
+      "personalized_for": "Taylor"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2024-06-14T12:32:45Z"
+    }
+  },
+  "test_passed": true
+}
